@@ -1,0 +1,18 @@
+# Solo se publica la web. Fuera: fotos originales del Drive, presskit y archivos de trabajo.
+/*
+!/index.html
+!/.nojekyll
+!/.gitignore
+!/img/
+/img/*
+!/img/aniv-abrazo.jpg
+!/img/aniv-cabina-publico.jpg
+!/img/aniv-camiseta.jpg
+!/img/aniv-laser.jpg
+!/img/aniv-puno-laser.jpg
+!/img/cartel-aniversario.jpg
+!/img/cartel-family-web.jpg
+!/img/darkden.webp
+!/img/retrato-rojo.jpg
+!/img/sc-avatar.jpg
+!/img/yt-videoset.jpg

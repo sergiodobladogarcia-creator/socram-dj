@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="es">
+<head>
+<title>SØCRAM · DJ Schranz</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="SØCRAM, DJ y productor de schranz y hard techno de Chozas de Canales (Toledo). Próximas fechas, sets, press kit y contratación.">
+<meta name="theme-color" content="#0b0909">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<!-- Vista previa al compartir. Si se compra dominio propio, cambiar estas direcciones -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="SØCRAM · DJ Schranz · Toledo">
+<meta property="og:description" content="Schranz y hard techno desde Chozas de Canales (Toledo). Booking: socrambookings@gmail.com.">
+<meta property="og:image" content="https://sergiodobladogarcia-creator.github.io/socram-dj/img/retrato-rojo.jpg">
+<meta property="og:url" content="https://sergiodobladogarcia-creator.github.io/socram-dj/">
+<link rel="canonical" href="https://sergiodobladogarcia-creator.github.io/socram-dj/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0909'/%3E%3Ctext x='32' y='49' font-family='Impact,Arial Narrow,sans-serif' font-size='46' fill='%23f3eeec' text-anchor='middle'%3E%C3%98%3C/text%3E%3Cline x1='6' y1='40' x2='58' y2='30' stroke='%23e3192b' stroke-width='4'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MusicGroup","name":"SØCRAM","genre":["Schranz","Hard techno","Industrial techno"],
+ "description":"DJ y productor de schranz de Chozas de Canales (Toledo).",
+ "location":{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"Chozas de Canales","addressRegion":"Toledo","addressCountry":"ES"}},
+ "telephone":"+34652902622","email":"socrambookings@gmail.com",
+ "sameAs":["https://www.instagram.com/socraamdj/","https://soundcloud.com/marcos-de-grado-cadas","https://www.youtube.com/watch?v=Ujxz-QntBlw"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap">
+<style>
+/* Concepto: póster de club a sangre. Logo con el corte rojo como firma visual,
+   fotos en duotono rojo/negro que recuperan su color al pasar por encima,
+   cartelera tipo line-up y booking a pantalla completa. Un solo tema oscuro, a propósito. */
+:root{
+  --ink:#0b0909;        /* negro de cabina, con un punto cálido */
+  --ink-2:#151011;      /* superficies */
+  --ink-3:#1e1617;      /* campos de formulario */
+  --line:#2e2224;       /* separadores */
+  --bone:#f3eeec;       /* texto principal */
+  --ash:#a89c9e;        /* texto secundario */
+  --red:#e3192b;        /* rojo láser, el del logo */
+  --red-deep:#6e0a13;   /* rojo sombra */
+  --display:"Anton","Impact","Arial Narrow",sans-serif;
+  --body:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--ink);color:var(--bone);font-family:var(--body);font-size:16px;line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--ink)}
+a{color:inherit}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.label{font-family:var(--mono);font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ash);margin:0}
+.label::before{content:"";display:inline-block;width:22px;height:2px;background:var(--red);vertical-align:.3em;margin-right:10px}
+h2{font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:.92;font-size:clamp(2.6rem,7vw,5.5rem);margin:14px 0 0;letter-spacing:.01em;text-wrap:balance}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+section{padding-block:clamp(64px,10vw,120px)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.head>p{max-width:42ch;color:var(--ash);margin:0}
+
+/* LOGO: réplica vectorial del logo (letras blancas + corte rojo) */
+.brand{position:relative;display:inline-block;font-family:var(--display);text-transform:uppercase;letter-spacing:.02em;line-height:1;text-decoration:none;color:var(--bone)}
+.brand::after{content:"";position:absolute;left:-6%;right:-4%;top:54%;height:max(2px,.055em);background:var(--red);transform:rotate(-3.5deg);transform-origin:left center}
+
+/* NAV */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(11,9,9,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
+.nav .brand{font-size:1.7rem}
+.menu{display:flex;align-items:center;gap:26px;list-style:none;margin:0;padding:0}
+.menu a{font-family:var(--mono);font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--ash);transition:color .2s}
+.menu a:hover{color:var(--bone)}
+.nav-right{display:flex;align-items:center;gap:10px}
+.lang{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;background:transparent;border:1px solid var(--line);padding:8px 10px;cursor:pointer;color:var(--ash)}
+.lang b{color:var(--bone)}
+.burger{display:none;width:42px;height:42px;background:transparent;border:1px solid var(--line);cursor:pointer;position:relative}
+.burger span,.burger span::before,.burger span::after{position:absolute;left:11px;right:11px;height:2px;background:var(--bone);content:"";transition:transform .25s,opacity .2s}
+.burger span{top:20px}.burger span::before{top:-7px;left:0;right:0}.burger span::after{top:7px;left:0;right:0}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span::after{transform:translateY(-7px) rotate(-45deg)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--mono);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:14px 22px;border:1px solid var(--red);background:var(--red);color:#fff;transition:background .2s,color .2s;cursor:pointer}
+.btn:hover{background:transparent;color:var(--bone)}
+.btn.ghost{background:transparent;border-color:var(--bone);color:var(--bone)}
+.btn.ghost:hover{background:var(--bone);color:var(--ink)}
+.btn.sm{padding:10px 16px}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);padding:0}
+.hero-photo{position:absolute;inset:0 0 0 auto;width:min(55%,720px)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 0%,rgba(11,9,9,.55) 30%,rgba(11,9,9,0) 60%),linear-gradient(0deg,var(--ink) 0%,rgba(11,9,9,0) 35%)}
+.scan{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px)}
+.hero .wrap{position:relative;padding-block:clamp(56px,9vw,110px) clamp(40px,6vw,72px);min-height:min(86vh,800px);display:flex;flex-direction:column;justify-content:flex-end;gap:26px}
+.hero h1{margin:0;align-self:flex-start;font-size:clamp(5rem,20vw,16.5rem);font-weight:400}
+.hero h1.brand::after{animation:cut .9s .35s cubic-bezier(.7,0,.2,1) both;box-shadow:0 0 24px rgba(227,25,43,.7)}
+@keyframes cut{from{transform:rotate(-3.5deg) scaleX(0)}to{transform:rotate(-3.5deg) scaleX(1)}}
+.tag{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center}
+.chip{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--line);padding:7px 12px;background:rgba(21,16,17,.75);text-decoration:none}
+.chip.live{border-color:var(--red);color:var(--bone)}
+.chip.live::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--red);margin-right:8px;vertical-align:1px;animation:pulse 1.2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.lead{max-width:36ch;font-size:clamp(1.05rem,1.7vw,1.3rem);margin:0}
+.lead em{font-style:normal;color:var(--red)}
+.lead{max-width:44rem}
+.lead .punch em{white-space:nowrap}
+.lead .punch{display:block;font-family:var(--display);font-size:clamp(2rem,4.2vw,3.4rem);line-height:1;text-transform:uppercase;letter-spacing:.01em;color:var(--bone)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+
+/* MARQUEE */
+.marquee{background:var(--red);color:var(--ink);overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;gap:38px;padding-block:14px;animation:slide 34s linear infinite}
+.marquee span{font-family:var(--display);font-size:clamp(1.4rem,3vw,2.2rem);text-transform:uppercase;letter-spacing:.02em}
+.marquee span::after{content:"/";margin-left:38px;opacity:.5}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* BIO */
+.about{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(32px,6vw,90px);align-items:start}
+.about>*{min-width:0}
+.about p.txt{font-size:1.08rem;color:#d8d0ce;max-width:60ch;margin:0 0 1.1em}
+.about p.txt strong{color:var(--bone)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:34px}
+.stat{padding:20px 12px 0 0;min-width:0}
+.stat+.stat{padding-left:16px;border-left:1px solid var(--line)}
+.stat .n{font-family:var(--display);font-size:clamp(2.4rem,5vw,3.6rem);line-height:1}
+.stat .n sup{color:var(--red);font-size:.5em;vertical-align:.8em}
+.stat .k{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ash);margin-top:8px}
+.sound{border:1px solid var(--line);background:var(--ink-2);padding:clamp(22px,3vw,32px)}
+.sound h3{margin:0 0 18px;font-family:var(--mono);font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ash);font-weight:400}
+.styles{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.styles li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.styles .s{font-family:var(--display);font-size:1.9rem;text-transform:uppercase;line-height:1}
+.styles .r{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ash);text-align:right}
+.styles li.main .s{color:var(--red)}
+.styles li.main .r{color:var(--bone)}
+.traits{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.traits span{font-size:.88rem;border:1px solid var(--line);padding:6px 10px;color:#d8d0ce}
+.studio{margin-top:20px;padding:14px 16px;background:var(--ink);border-left:2px solid var(--red);font-size:.95rem;color:#d8d0ce}
+
+/* BANDA DE PÚBLICO */
+.crowd{position:relative;padding:0;min-height:clamp(340px,52vw,620px);display:flex;align-items:flex-end;overflow:hidden;border-block:1px solid var(--line)}
+.crowd img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.crowd::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(11,9,9,.95) 0%,rgba(11,9,9,.35) 45%,rgba(11,9,9,.15) 100%)}
+.crowd .wrap{position:relative;z-index:1;padding-block:clamp(32px,5vw,64px);width:100%}
+.crowd blockquote{margin:0;max-width:30ch;font-family:var(--display);font-size:clamp(1.8rem,4vw,3.2rem);line-height:1.02;text-transform:uppercase}
+.crowd cite{display:block;margin-top:14px;font-style:normal;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ash)}
+
+/* PRÓXIMA FECHA */
+.next{background:radial-gradient(ellipse at 80% 20%,rgba(227,25,43,.22),transparent 60%),var(--ink-2);border-bottom:1px solid var(--line)}
+.next-grid{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:clamp(32px,6vw,80px);align-items:center}
+.next-grid>*{min-width:0}
+.poster{position:relative;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.6);background:var(--ink)}
+.poster img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.poster .stamp{position:absolute;top:14px;left:-10px;background:var(--red);color:#fff;font-family:var(--mono);font-size:.72rem;font-weight:700;letter-spacing:.16em;padding:8px 12px;text-transform:uppercase}
+.date-big{display:flex;align-items:baseline;gap:18px;margin:18px 0 6px;flex-wrap:wrap}
+.date-big .d{font-family:var(--display);font-size:clamp(6rem,14vw,10rem);line-height:.85;color:var(--red)}
+.date-big .m{font-family:var(--display);font-size:clamp(2rem,4.5vw,3.4rem);line-height:1;text-transform:uppercase}
+.date-big .m small{display:block;font-family:var(--mono);font-size:.8rem;letter-spacing:.18em;color:var(--ash)}
+.venue{font-size:1.15rem;margin:6px 0 22px;color:#d8d0ce}
+.venue b{display:block;font-family:var(--display);font-weight:400;font-size:2rem;text-transform:uppercase;letter-spacing:.01em;color:var(--bone)}
+.lineup{list-style:none;margin:0 0 24px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.lineup li{font-family:var(--mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line);padding:6px 10px;color:var(--ash)}
+.lineup li.me{border-color:var(--red);color:var(--bone);background:rgba(227,25,43,.12)}
+.days{display:inline-flex;align-items:baseline;gap:12px;margin-bottom:26px;padding:12px 18px;border:1px solid var(--line);background:var(--ink)}
+.days b{font-family:var(--display);font-weight:400;font-size:2.6rem;line-height:1;font-variant-numeric:tabular-nums;color:var(--bone)}
+.days span{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ash)}
+.no-dates{text-align:left;max-width:640px}
+.no-dates p{color:#d8d0ce;font-size:1.1rem}
+
+/* TRAYECTORIA */
+.gigs{border-top:1px solid var(--line)}
+.gig{display:grid;grid-template-columns:150px 1.3fr 1fr 130px;gap:20px;align-items:center;padding:22px 8px;border-bottom:1px solid var(--line);transition:background .25s,padding .25s}
+.gig>*{min-width:0}
+.gig:hover{background:linear-gradient(90deg,rgba(227,25,43,.14),transparent);padding-left:20px}
+.gig .when{font-family:var(--mono);font-size:.82rem;letter-spacing:.08em;color:var(--ash);font-variant-numeric:tabular-nums;text-transform:uppercase}
+.gig .what{font-family:var(--display);font-size:clamp(1.5rem,3vw,2.2rem);text-transform:uppercase;line-height:1}
+.gig .what small{display:block;font-family:var(--body);font-size:.85rem;text-transform:none;color:var(--ash);margin-top:6px;letter-spacing:0;line-height:1.4}
+.gig .where{color:#d8d0ce}
+.gig .tagx{justify-self:end;font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);padding:5px 9px;color:var(--ash);white-space:nowrap}
+.gig.up .tagx{border-color:var(--red);color:#fff;background:var(--red)}
+.gig.big .what{color:var(--bone)}
+.gig.big .tagx{border-color:var(--bone);color:var(--bone)}
+.clubs{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;align-items:baseline}
+.clubs span{font-family:var(--display);font-size:clamp(1.3rem,2.4vw,1.8rem);text-transform:uppercase;color:var(--ash)}
+.clubs .label{flex-basis:100%}
+
+/* GALERÍA en duotono */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:clamp(150px,19vw,250px);grid-auto-flow:dense;gap:10px}
+.shot{margin:0;padding:0;border:0;position:relative;overflow:hidden;background:var(--red);cursor:zoom-in;display:block;width:100%;height:100%}
+.shot img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.25) brightness(1.15);mix-blend-mode:multiply;transition:transform .6s,filter .4s}
+.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(11,9,9,.75),transparent 45%);pointer-events:none;transition:opacity .3s}
+.shot:hover img,.shot:focus-visible img{filter:none;mix-blend-mode:normal;transform:scale(1.04)}
+.shot .cap{position:absolute;left:12px;bottom:10px;z-index:1;font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;text-align:left}
+.wide{grid-column:span 2}
+.tall{grid-row:span 2}
+
+/* LIGHTBOX */
+.lb{position:fixed;inset:0;z-index:80;background:rgba(5,4,4,.96);display:grid;grid-template-rows:1fr auto;padding:calc(env(safe-area-inset-top,0px) + 56px) max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 16px) max(16px,env(safe-area-inset-left,0px))}
+.lb img{max-width:100%;max-height:100%;margin:auto;object-fit:contain}
+.lb-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:14px}
+.lb-cap{font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ash)}
+.lb button{background:transparent;border:1px solid var(--line);color:var(--bone);font-family:var(--mono);font-size:.8rem;padding:10px 14px;cursor:pointer}
+.lb button:hover{border-color:var(--red)}
+.lb .x{position:absolute;top:calc(env(safe-area-inset-top,0px) + 12px);right:max(16px,env(safe-area-inset-right,0px))}
+
+/* SETS */
+.players{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}
+.players>*{min-width:0}
+.player{border:1px solid var(--line);background:var(--ink-2);display:flex;flex-direction:column}
+.embed{position:relative;aspect-ratio:16/9;max-width:100%;background:#000;overflow:hidden}
+.embed.sc{aspect-ratio:auto;height:100%;min-height:300px}
+.embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.embed .poster-btn{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#000}
+.embed .poster-btn img{width:100%;height:100%;object-fit:cover;opacity:.75;transition:opacity .3s,transform .6s}
+.embed .poster-btn:hover img{opacity:.95;transform:scale(1.03)}
+.embed .poster-btn .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.play{width:72px;height:72px;border-radius:50%;background:var(--red);display:grid;place-items:center;box-shadow:0 0 0 10px rgba(227,25,43,.2)}
+.play svg{width:24px;height:24px;fill:#fff;margin-left:4px}
+.sc-cover{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,rgba(227,25,43,.35),transparent 60%),var(--ink)}
+.embed .sc-cover img{width:44%;max-width:200px;height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;opacity:1;border:2px solid var(--red)}
+.player .meta{padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line)}
+.player h3{margin:0;font-family:var(--display);font-weight:400;font-size:1.6rem;text-transform:uppercase;line-height:1}
+.player p{margin:4px 0 0;color:var(--ash);font-size:.9rem}
+.player .meta a{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ash);white-space:nowrap}
+.player .meta a:hover{color:var(--red)}
+
+/* PRESS KIT */
+.kit{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.kit>*{min-width:0}
+.card{border:1px solid var(--line);background:var(--ink-2);padding:clamp(20px,2.6vw,28px)}
+.card h3{margin:0 0 16px;font-family:var(--display);font-weight:400;font-size:1.7rem;text-transform:uppercase;line-height:1}
+.card p{margin:0 0 12px;color:#d8d0ce;font-size:.95rem}
+.card dl{margin:0;display:grid;gap:12px}
+.card dt{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.card dd{margin:2px 0 0;color:#d8d0ce;font-size:.95rem}
+.card .btn{margin-top:8px}
+.mail-line{font-family:var(--mono);font-weight:700;color:var(--bone)!important;word-break:break-all;user-select:all}
+.copy-bio{background:transparent;border:1px solid var(--line);color:var(--ash);font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;cursor:pointer}
+.copy-bio:hover{color:var(--bone);border-color:var(--bone)}
+
+/* BOOKING */
+.booking{position:relative;overflow:hidden;background:var(--red);color:var(--ink)}
+.booking::before{content:"BOOKING BOOKING BOOKING";position:absolute;top:18%;left:-2%;font-family:var(--display);font-size:clamp(8rem,22vw,20rem);white-space:nowrap;color:rgba(0,0,0,.08);line-height:1;pointer-events:none}
+.booking .wrap{position:relative;display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,5vw,70px);align-items:start}
+.booking .wrap>*{min-width:0}
+.booking .label{color:rgba(11,9,9,.75)}
+.booking .label::before{background:var(--ink)}
+.booking p.intro{font-size:1.15rem;max-width:44ch;margin:18px 0 26px}
+.direct{display:grid;gap:14px}
+.direct .row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:2px solid var(--ink);padding-top:12px}
+.direct .k{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;display:block}
+.direct .num{font-family:var(--display);font-size:clamp(2rem,4.6vw,3rem);letter-spacing:.03em;line-height:1;user-select:all;font-variant-numeric:tabular-nums}
+.direct .mail{font-family:var(--mono);font-size:clamp(.85rem,1.6vw,1rem);word-break:break-all;user-select:all;font-weight:700}
+.copy{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;background:var(--ink);color:var(--bone);border:1px solid var(--ink);padding:8px 12px;cursor:pointer}
+.form{background:var(--ink);color:var(--bone);padding:clamp(22px,3vw,34px);display:grid;gap:16px;box-shadow:16px 16px 0 rgba(0,0,0,.25)}
+.form h3{margin:0;font-family:var(--display);font-weight:400;font-size:1.9rem;text-transform:uppercase;line-height:1}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fields>*{min-width:0}
+.field{display:grid;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ash)}
+.field input,.field select,.field textarea{width:100%;background:var(--ink-3);border:1px solid var(--line);padding:12px;border-radius:0;font-size:1rem;color:var(--bone)}
+.field textarea{min-height:90px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--red)}
+.field.err input{border-color:var(--red)}
+.form-msg{font-size:.9rem;color:#ff8a94;min-height:1.2em;margin:0}
+.form .btn{width:100%}
+.form small{color:var(--ash);font-size:.8rem}
+.fallback{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.fallback small{flex:1 1 220px}
+
+footer{border-top:1px solid var(--line);padding-bottom:70px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-block:28px}
+footer .brand{font-size:1.4rem}
+footer nav{display:flex;gap:20px;flex-wrap:wrap}
+footer nav a{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ash);text-decoration:none}
+footer nav a:hover{color:var(--red)}
+
+/* BOTÓN FLOTANTE DE BOOKING POR CORREO */
+.wa{position:fixed;right:calc(max(16px,env(safe-area-inset-right,0px)));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;width:58px;height:58px;border-radius:50%;background:var(--red);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5);transition:transform .2s}
+.wa:hover{transform:scale(1.07)}
+.wa svg{width:30px;height:30px;fill:#fff}
+
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.rise.d1{animation-delay:.1s}.rise.d2{animation-delay:.22s}.rise.d3{animation-delay:.34s}
+@keyframes rise{from{transform:translateY(24px)}to{transform:none}}
+
+@media (max-width:960px){
+  .burger{display:block}
+  .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--ink);border-bottom:1px solid var(--line);padding:8px max(20px,env(safe-area-inset-right,0px)) 18px max(20px,env(safe-area-inset-left,0px))}
+  .menu.open{display:flex}
+  .menu a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-size:.9rem;color:var(--bone)}
+  .about,.next-grid,.booking .wrap,.players{grid-template-columns:1fr}
+  .kit{grid-template-columns:1fr}
+  .poster{max-width:420px}
+  .gig{grid-template-columns:1fr auto;gap:6px 16px}
+  .gig .when{grid-column:1/-1}
+  .gig .tagx{grid-row:2/4;grid-column:2}
+  .embed.sc{min-height:320px}
+}
+@media (max-width:640px){
+  .nav .btn{display:none}
+  .hero-photo{width:100%;bottom:auto;height:66%}
+  .hero-photo img{object-position:60% 28%}
+  .hero-photo::after{background:linear-gradient(0deg,var(--ink) 8%,rgba(11,9,9,.35) 55%,rgba(11,9,9,.2) 100%)}
+  .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:44vw}
+  .tall{grid-row:span 1}
+  .m-wide{grid-column:span 2}
+  .fields{grid-template-columns:1fr}
+  .stat .k{font-size:.58rem;letter-spacing:.06em}
+  .stat+.stat{padding-left:10px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="SØCRAM, inicio">SØCRAM</a>
+    <ul class="menu" id="menu">
+      <li><a href="#bio" data-en="Bio">Bio</a></li>
+      <li><a href="#fechas" data-en="Dates">Fechas</a></li>
+      <li><a href="#galeria" data-en="Gallery">Galería</a></li>
+      <li><a href="#sets">Sets</a></li>
+      <li><a href="#presskit">Press kit</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="lang" id="lang" type="button" aria-label="Cambiar idioma / Change language"><b>ES</b> / EN</button>
+      <a class="btn sm" href="#booking" data-en="Contact">Contacto</a>
+      <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-controls="menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-photo"><img src="img/retrato-rojo.jpg" alt="SØCRAM de perfil bajo luz roja en la cabina de Family Club" fetchpriority="high"></div>
+    <div class="scan"></div>
+    <div class="wrap">
+      <div class="tag rise">
+        <a class="chip live" href="#proxima" id="hero-chip" hidden></a>
+        <span class="chip">DJ / Producer</span>
+        <span class="chip">Chozas de Canales · Toledo</span>
+      </div>
+      <h1 class="brand rise d1">SØCRAM</h1>
+      <p class="lead rise d2" data-en="<span class=&quot;punch&quot;>Hard. Fast. <em>Relentless.</em></span>"><span class="punch">Duro. Rápido. <em>Sin respiro.</em></span></p>
+      <div class="cta rise d3">
+        <a class="btn" href="#booking" data-en="Book him">Contratar</a>
+        <a class="btn ghost" href="#sets" data-en="▶ Listen to sets">▶ Escuchar sets</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>Family Club</span><span>190 dBs</span><span>Pulse</span><span>Hangar48</span><span>DarkDen</span><span>Eleven Chill</span><span>Club Ibiza</span>
+      <span>Family Club</span><span>190 dBs</span><span>Pulse</span><span>Hangar48</span><span>DarkDen</span><span>Eleven Chill</span><span>Club Ibiza</span>
+    </div>
+  </div>
+
+  <section id="bio">
+    <div class="wrap about">
+      <div>
+        <p class="label">Bio</p>
+        <h2>Trust my<br>process</h2>
+        <div style="margin-top:30px">
+          <p class="txt" data-en="Born and based in <strong>Chozas de Canales (Toledo)</strong>, <strong>SØCRAM</strong> is part of the new wave of industrial and schranz sound in Spain. After two years sharpening his skills behind the decks, he has built a style of distorted kicks, frantic metallic percussion and a crowd reading designed to keep the tension at its peak.">Nacido y afincado en <strong>Chozas de Canales (Toledo)</strong>, <strong>SØCRAM</strong> forma parte de la nueva ola del sonido industrial y schranz en España. Tras dos años perfeccionando su técnica en cabina, ha construido un estilo de bombos distorsionados, percusión metálica frenética y una lectura de pista pensada para mantener la tensión al máximo.</p>
+          <p class="txt" data-en="His fast rise has taken him to key clubs and promoters such as the legendary <strong>Family Club</strong>, where he played the <strong>31st anniversary</strong>, <strong>Pulse</strong> and <strong>Hangar48</strong>.">Su rápida proyección le ha llevado a clubs y promotoras de referencia como el mítico <strong>Family Club</strong>, donde pinchó en su <strong>31 aniversario</strong>, <strong>Pulse</strong> o <strong>Hangar48</strong>.</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="n">2<sup>+</sup></div><div class="k" data-en="Years behind the decks">Años en cabina</div></div>
+          <div class="stat"><div class="n" id="stat-clubs">5</div><div class="k" data-en="Clubs &amp; promoters">Clubs y promotoras</div></div>
+          <div class="stat"><div class="n">3</div><div class="k" data-en="Provinces">Provincias</div></div>
+        </div>
+      </div>
+      <aside class="sound">
+        <h3 data-en="His sound">Su sonido</h3>
+        <ul class="styles">
+          <li class="main"><span class="s">Schranz</span><span class="r" data-en="Main style">Estilo principal</span></li>
+          <li><span class="s">Hard techno</span><span class="r" data-en="Peak time">Hora punta</span></li>
+          <li><span class="s">Industrial</span><span class="r" data-en="Dark nights">Noches oscuras</span></li>
+          <li><span class="s">Techno / Groove</span><span class="r" data-en="Warm-ups &amp; edits">Warm-ups y adaptaciones</span></li>
+        </ul>
+        <div class="traits">
+          <span data-en="Distorted kicks">Bombos distorsionados</span><span data-en="Metallic percussion">Percusión metálica</span><span data-en="Tension start to finish">Tensión de principio a fin</span>
+        </div>
+        <p class="studio" data-en="<strong>In the studio:</strong> working on his first original tracks, aiming to carry all the aggression of his sets into his releases."><strong>En el estudio:</strong> trabajando en sus primeros temas propios, con la idea de llevar toda la potencia de sus sets a sus lanzamientos.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="crowd" aria-label="Family Club, 31 aniversario">
+    <img src="img/aniv-cabina-publico.jpg" alt="SØCRAM de espaldas en la cabina frente al público de Family Club" loading="lazy">
+    <div class="wrap">
+      <blockquote data-en="“Schranz at full blast, the room blown apart and my people by my side. That's what drives me.”">“Schranz a tope, la sala reventada y mi gente al lado. Eso es lo que me mueve.”</blockquote>
+      <cite data-en="SØCRAM · Family Club 31st anniversary">SØCRAM · Family Club 31 aniversario</cite>
+    </div>
+  </section>
+
+  <section class="next" id="proxima">
+    <div class="wrap">
+      <div class="next-grid" id="next-on">
+        <div class="poster"><img id="next-img" src="img/cartel-family-web.jpg" alt=""><span class="stamp" data-en="Next date">Próxima fecha</span></div>
+        <div>
+          <p class="label" data-en="Next date">Próxima fecha</p>
+          <div class="date-big"><span class="d" id="next-d"></span><span class="m"><small id="next-wd"></small><span id="next-m"></span></span></div>
+          <p class="venue"><b id="next-club"></b><span id="next-where"></span></p>
+          <ul class="lineup" id="next-lineup" aria-label="Line-up"></ul>
+          <div class="days" id="next-days"><b id="days-n"></b><span id="days-t"></span></div>
+          <div class="cta"><a class="btn" id="next-link" href="#" target="_blank" rel="noopener" data-en="Party info">Info de la fiesta</a></div>
+        </div>
+      </div>
+      <div class="no-dates" id="next-off" hidden>
+        <p class="label" data-en="Next date">Próxima fecha</p>
+        <h2 data-en="New dates coming soon">Nuevas fechas muy pronto</h2>
+        <p data-en="The calendar is open. If you want SØCRAM at your club or party, get in touch.">El calendario está abierto. Si quieres a SØCRAM en tu club o fiesta, escríbele.</p>
+        <a class="btn" href="#booking" data-en="Book a date">Reservar fecha</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="fechas">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="label" data-en="Track record">Trayectoria</p>
+          <h2 data-en="Where he<br>has played">Dónde ha<br>pinchado</h2>
+        </div>
+        <p data-en="Clubs and parties across Toledo, Madrid and Ciudad Real.">Clubs y fiestas en Toledo, Madrid y Ciudad Real.</p>
+      </div>
+      <div class="gigs" id="gigs"></div>
+      <div class="clubs">
+        <p class="label" data-en="Clubs and promoters">Clubs y promotoras</p>
+        <span>Family Club</span><span>Pulse</span><span>Hangar48</span><span>DarkDen</span><span>Eleven Chill</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="label" data-en="Gallery">Galería</p>
+          <h2 data-en="In the booth">En cabina</h2>
+        </div>
+        <p data-en="Tap any photo to see it full size and in colour.">Toca cualquier foto para verla en grande y a color.</p>
+      </div>
+      <div class="gallery" id="gallery">
+        <button class="shot wide m-wide" type="button"><img src="img/aniv-puno-laser.jpg" alt="SØCRAM con el puño en alto entre láseres" loading="lazy"><span class="cap">Family Club · 31 aniversario</span></button>
+        <button class="shot tall" type="button"><img src="img/cartel-aniversario.jpg" alt="Cartel de SØCRAM para el 31 aniversario de Family Club, 17 de octubre" loading="lazy"><span class="cap">Cartel 31 aniversario</span></button>
+        <button class="shot" type="button"><img src="img/aniv-camiseta.jpg" alt="El público levanta una camiseta con el nombre SØCRAM" loading="lazy"><span class="cap">La camiseta</span></button>
+        <button class="shot" type="button"><img src="img/darkden.webp" alt="Cartel de SØCRAM para DarkDen" loading="lazy" style="object-position:50% 30%"><span class="cap">DarkDen</span></button>
+        <button class="shot wide m-wide" type="button"><img src="img/aniv-abrazo.jpg" alt="SØCRAM abrazando a un amigo en la pista" loading="lazy"><span class="cap">La familia</span></button>
+        <button class="shot" type="button"><img src="img/aniv-laser.jpg" alt="Láseres sobre la cabina mientras pincha SØCRAM" loading="lazy"><span class="cap">Láseres</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="sets" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="label" data-en="Listen">Escúchalo</p>
+          <h2>Sets</h2>
+        </div>
+        <p data-en="Full sessions to get an idea of what happens when SØCRAM takes the booth.">Sesiones completas para hacerse una idea de lo que pasa cuando SØCRAM coge la cabina.</p>
+      </div>
+      <div class="players">
+        <div class="player">
+          <div class="embed" id="yt">
+            <a class="poster-btn" href="https://www.youtube.com/watch?v=Ujxz-QntBlw" target="_blank" rel="noopener" data-src="https://www.youtube.com/embed/Ujxz-QntBlw?autoplay=1&amp;rel=0&amp;playsinline=1" data-title="Videoset SØCRAM x 190 dBs" aria-label="Reproducir videoset SØCRAM x 190 dBs">
+              <img src="img/yt-videoset.jpg" alt="" loading="lazy">
+              <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
+            </a>
+          </div>
+          <div class="meta">
+            <div><h3>SØCRAM x 190 dBs</h3><p data-en="Videoset at La Nave · schranz at its peak">Videoset en La Nave · schranz en su máximo esplendor</p></div>
+            <a href="https://www.youtube.com/watch?v=Ujxz-QntBlw" target="_blank" rel="noopener" data-en="Open on YouTube ↗">Abrir en YouTube ↗</a>
+          </div>
+        </div>
+        <div class="player">
+          <div class="embed sc" id="sc">
+            <a class="poster-btn" href="https://on.soundcloud.com/JCB0BBdlkRfWUrBuII" target="_blank" rel="noopener" data-src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Fusers%2F1434236294&amp;color=%23e3192b&amp;auto_play=true&amp;visual=true&amp;show_artwork=true" data-title="SØCRAM en SoundCloud" aria-label="Escuchar a SØCRAM en SoundCloud">
+              <span class="sc-cover"><img src="img/sc-avatar.jpg" alt="" loading="lazy"></span>
+              <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
+            </a>
+          </div>
+          <div class="meta">
+            <div><h3>SoundCloud</h3><p data-en="Sessions like “Palo tras palo”: from groove to schranz">Sesiones como “Palo tras palo”: del groove al schranz</p></div>
+            <a href="https://on.soundcloud.com/JCB0BBdlkRfWUrBuII" target="_blank" rel="noopener" data-en="Open on SoundCloud ↗">Abrir en SoundCloud ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="presskit" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="label" data-en="For promoters">Para promotores</p>
+          <h2>Press kit</h2>
+        </div>
+        <p data-en="Everything a promoter needs to announce and book SØCRAM.">Todo lo que necesita un promotor para anunciar y contratar a SØCRAM.</p>
+      </div>
+      <div class="kit">
+        <div class="card">
+          <h3 data-en="Short bio">Bio corta</h3>
+          <p id="bio-short" data-en="SØCRAM is an emerging DJ and producer from Toledo, specialised in the hardest and fastest sounds of schranz. With two years behind the decks, his raw energy and relentless selection have taken him to lineups at Family Club and Pulse, making him one of the freshest names of the new hard generation.">SØCRAM es un DJ y productor emergente de Toledo, especializado en los sonidos más contundentes y acelerados del schranz. Con dos años de trayectoria en cabina, su energía cruda y su selección implacable le han llevado a carteles de Family Club y Pulse, y lo sitúan como una de las apuestas más frescas de la nueva generación hard.</p>
+          <button class="copy-bio" type="button" id="copy-bio" data-en="Copy bio">Copiar bio</button>
+        </div>
+        <div class="card">
+          <h3 data-en="Tech rider">Rider técnico</h3>
+          <dl>
+            <div><dt data-en="Decks">Platos</dt><dd data-en="2 or 3 × Pioneer CDJ-3000 / CDJ-2000NXS2, linked via Pro DJ Link">2 o 3 × Pioneer CDJ-3000 / CDJ-2000NXS2, enlazados por Pro DJ Link</dd></div>
+            <div><dt>Mixer</dt><dd>Allen &amp; Heath Xone:96 / Pioneer DJM-750MK2 / DJM-A9</dd></div>
+            <div><dt data-en="Monitoring">Monitores</dt><dd data-en="2 high-power booth monitors with independent volume control from the mixer">2 monitores de cabina de alta potencia con volumen independiente desde la mesa</dd></div>
+          </dl>
+        </div>
+        <div class="card">
+          <h3 data-en="Booking contact">Contacto de booking</h3>
+          <p data-en="Proposals for dates, fees and events go by email. Photos and logo for posters are sent on request once the date is confirmed.">Las propuestas de fechas, caché y eventos se reciben por correo. Las fotos y el logo para carteles se envían bajo petición al confirmar la fecha.</p>
+          <p class="mail-line">socrambookings@gmail.com</p>
+          <a class="btn" href="#booking" data-en="Send a proposal">Enviar propuesta</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="booking" id="booking">
+    <div class="wrap">
+      <div>
+        <p class="label" data-en="Booking">Contratación</p>
+        <h2 data-en="Want him<br>in your booth?">¿Lo quieres<br>en tu cabina?</h2>
+        <p class="intro" data-en="Clubs, festivals, private parties and events. Fill in the form and your email opens with the proposal ready to send to his booking address.">Clubs, festivales, fiestas privadas y eventos. Rellena el formulario y se abre tu correo con la propuesta lista para enviar a su email de booking.</p>
+        <div class="direct">
+          <div class="row"><div><span class="k" data-en="Booking email">Email de booking</span><span class="mail">socrambookings@gmail.com</span></div><button class="copy" type="button" id="copy-mail" data-copy="socrambookings@gmail.com" data-en="Copy">Copiar</button></div>
+          <div class="row"><div><span class="k" data-en="Phone">Teléfono</span><span class="num">652 90 26 22</span></div><button class="copy" type="button" id="copy-tel" data-copy="652902622" data-en="Copy">Copiar</button></div>
+        </div>
+      </div>
+      <form class="form" id="form" novalidate>
+        <h3 data-en="Request a date">Pide fecha</h3>
+        <div class="fields">
+          <div class="field"><label for="f-name" data-en="Your name *">Tu nombre *</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="f-date" data-en="Event date *">Fecha del evento *</label><input id="f-date" name="date" type="date" required></div>
+          <div class="field"><label for="f-place" data-en="Club / city">Sala / ciudad</label><input id="f-place" name="place"></div>
+          <div class="field"><label for="f-type" data-en="Event type">Tipo de evento</label>
+            <select id="f-type" name="type">
+              <option data-en="Club night">Noche de club</option>
+              <option data-en="Festival">Festival</option>
+              <option data-en="Private party">Fiesta privada</option>
+              <option data-en="Other">Otro</option>
+            </select></div>
+          <div class="field full"><label for="f-msg" data-en="Details (set time, fee, line-up…)">Detalles (horario, caché, line-up…)</label><textarea id="f-msg" name="msg"></textarea></div>
+        </div>
+        <p class="form-msg" id="form-msg" role="alert"></p>
+        <a class="btn" id="send" href="mailto:socrambookings@gmail.com" data-en="Send by email">Enviar por correo</a>
+        <div class="fallback">
+          <small data-en="If your email app doesn't open, copy the proposal and send it to socrambookings@gmail.com.">Si no se abre tu correo, copia la propuesta y envíala a socrambookings@gmail.com.</small>
+          <button class="copy-bio" type="button" id="copy-proposal" data-en="Copy proposal">Copiar propuesta</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top">SØCRAM</a>
+    <nav>
+      <a href="https://www.instagram.com/socraamdj/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://on.soundcloud.com/JCB0BBdlkRfWUrBuII" target="_blank" rel="noopener">SoundCloud</a>
+      <a href="https://www.youtube.com/watch?v=Ujxz-QntBlw" target="_blank" rel="noopener">YouTube</a>
+      <a href="#booking" data-en="Contact">Contacto</a>
+    </nav>
+    <p class="label" style="margin:0">DJ / Producer · Chozas de Canales (Toledo)</p>
+  </div>
+</footer>
+
+<a class="wa" href="#booking" aria-label="Enviar una propuesta de booking por correo">
+  <svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.4V17h16V7.4l-8 5.3-8-5.3zM5.6 7l6.4 4.3L18.4 7H5.6z"/></svg>
+</a>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <img id="lb-img" src="" alt="">
+  <div class="lb-bar">
+    <button type="button" id="lb-prev" aria-label="Foto anterior">←</button>
+    <span class="lb-cap" id="lb-cap"></span>
+    <button type="button" id="lb-next" aria-label="Foto siguiente">→</button>
+  </div>
+  <button type="button" class="x" id="lb-x" aria-label="Cerrar">✕</button>
+</div>
+
+<script>
+/* ============================================================
+   FECHAS: edita SOLO esta lista para añadir o cambiar fechas.
+   - fecha: AAAA-MM-DD (si no se sabe el día, pon el día 1 y usa "texto")
+   - texto: lo que se ve en la columna de fecha si no quieres el día exacto
+   - Las fechas pasadas pasan solas a "Trayectoria" y la próxima
+     se elige sola. Si no hay ninguna futura, sale "Nuevas fechas".
+   ============================================================ */
+var FECHAS = [
+  {fecha:"2026-12-12", club:"Family Club", evento:"Especial Hardtechno", evento_en:"Hard techno special", lugar:"Club Ibiza · Añover de Tajo (Toledo)", estilo:"Hard techno",
+   lineup:["Fernanda Martins","White2Black","Monsai","Kory Kox","Miguel Rivas"], cartel:"img/cartel-family-web.jpg", enlace:"https://www.instagram.com/familyclubsince1995/"},
+  {fecha:"2026-11-01", texto:"Nov · 2026", texto_en:"Nov · 2026", club:"DarkDen", evento:"Noche DarkDen", evento_en:"DarkDen night", lugar:"Mumbai Disco", estilo:"Hard techno"},
+  {fecha:"2026-10-01", texto:"2026", texto_en:"2026", club:"190 dBs", evento:"Videoset en La Nave y primera fiesta juntos", evento_en:"Videoset at La Nave and first party together", lugar:"Madrid", estilo:"Schranz"},
+  {fecha:"2026-10-17", club:"Family Club · 31 aniversario", club_en:"Family Club · 31st anniversary", evento:"Una de las noches grandes del club", evento_en:"One of the club's biggest nights", lugar:"Añover de Tajo (Toledo)", estilo:"Schranz", destacada:true},
+  {fecha:"2025-08-02", club:"Pulse", evento:"Con Aníbal Santos e Isabela Clerc", evento_en:"With Aníbal Santos and Isabela Clerc", lugar:"Auditorio de El Robledo (Ciudad Real)", estilo:"Techno"},
+  {fecha:"2025-06-13", club:"Eleven Chill", evento:"Industrial Schranz Night", evento_en:"Industrial Schranz Night", lugar:"Villaluenga de la Sagra (Toledo)", estilo:"Industrial"}
+];
+
+var LANG = "es";
+var MESES = {es:["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Sep","Oct","Nov","Dic"], en:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]};
+var MESES_L = {es:["Enero","Febrero","Marzo","Abril","Mayo","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"], en:["January","February","March","April","May","June","July","August","September","October","November","December"]};
+var DIAS = {es:["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"], en:["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"]};
+
+function parse(f){var p=f.split("-");return new Date(+p[0],+p[1]-1,+p[2]);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function t(o,k){return (LANG==="en" && o[k+"_en"]) ? o[k+"_en"] : o[k];}
+
+function renderDates(){
+  var hoy=new Date(); hoy.setHours(0,0,0,0);
+  var futuras=FECHAS.filter(function(f){return !f.texto && parse(f.fecha)>=hoy;}).sort(function(a,b){return parse(a.fecha)-parse(b.fecha);});
+  var todas=FECHAS.slice().sort(function(a,b){return parse(b.fecha)-parse(a.fecha);});
+  var next=futuras[0];
+
+  // Lista de trayectoria
+  var html=todas.map(function(f){
+    var d=parse(f.fecha), up=(next && f===next) || (!f.texto && d>=hoy);
+    var when=f.texto ? t(f,"texto") : (("0"+d.getDate()).slice(-2)+" · "+MESES[LANG][d.getMonth()]+" · "+d.getFullYear());
+    var tag=up ? (LANG==="en"?"Upcoming":"Próxima") : f.estilo;
+    return '<div class="gig'+(up?' up':'')+(f.destacada?' big':'')+'"><div class="when">'+esc(when)+'</div><div class="what">'+esc(t(f,"club"))+'<small>'+esc(t(f,"evento"))+'</small></div><div class="where">'+esc(f.lugar)+'</div><span class="tagx">'+esc(tag)+'</span></div>';
+  }).join("");
+  document.getElementById("gigs").innerHTML=html;
+
+  // Próxima fecha + chip de la portada
+  var on=document.getElementById("next-on"), off=document.getElementById("next-off"), chip=document.getElementById("hero-chip");
+  if(!next){on.hidden=true;off.hidden=false;chip.hidden=false;chip.textContent=LANG==="en"?"Booking open":"Booking abierto";chip.href="#booking";return;}
+  on.hidden=false;off.hidden=true;
+  var d=parse(next.fecha);
+  chip.hidden=false; chip.href="#proxima";
+  chip.textContent=(LANG==="en"?"Next: ":"Próxima: ")+("0"+d.getDate()).slice(-2)+"."+("0"+(d.getMonth()+1)).slice(-2)+" "+next.club;
+  document.getElementById("next-d").textContent=d.getDate();
+  document.getElementById("next-m").textContent=MESES_L[LANG][d.getMonth()];
+  document.getElementById("next-wd").textContent=DIAS[LANG][d.getDay()]+" · "+d.getFullYear();
+  document.getElementById("next-club").textContent=t(next,"club");
+  document.getElementById("next-where").textContent=next.lugar+" · "+t(next,"evento");
+  var img=document.getElementById("next-img");
+  if(next.cartel){img.src=next.cartel;img.alt=(LANG==="en"?"Poster: ":"Cartel: ")+next.club+" "+next.fecha;img.parentNode.hidden=false;} else {img.parentNode.hidden=true;}
+  document.getElementById("next-lineup").innerHTML=(next.lineup||[]).map(function(n){return "<li>"+esc(n)+"</li>";}).join("")+'<li class="me">SØCRAM</li>';
+  var dias=Math.round((d-hoy)/864e5);
+  document.getElementById("days-n").textContent=dias===0?(LANG==="en"?"Tonight":"Hoy"):dias;
+  document.getElementById("days-t").textContent=dias===0?"":(LANG==="en"?(dias===1?"day to go":"days to go"):(dias===1?"día para la fiesta":"días para la fiesta"));
+  var link=document.getElementById("next-link");
+  if(next.enlace){link.href=next.enlace;link.hidden=false;} else {link.hidden=true;}
+}
+
+// Idioma ES / EN
+function setLang(l){
+  LANG=l; document.documentElement.lang=l;
+  document.querySelectorAll("[data-en]").forEach(function(el){
+    if(el.dataset.es===undefined) el.dataset.es=el.innerHTML;
+    el.innerHTML = l==="en" ? el.dataset.en : el.dataset.es;
+  });
+  document.getElementById("lang").innerHTML = l==="en" ? "ES / <b>EN</b>" : "<b>ES</b> / EN";
+  renderDates(); buildWa();
+  try{localStorage.setItem("socram-lang",l);}catch(e){}
+}
+document.getElementById("lang").addEventListener("click",function(){setLang(LANG==="es"?"en":"es");});
+
+// Menú móvil
+var burger=document.getElementById("burger"), menu=document.getElementById("menu");
+burger.addEventListener("click",function(){var o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o);});
+menu.addEventListener("click",function(e){if(e.target.tagName==="A"){menu.classList.remove("open");burger.setAttribute("aria-expanded","false");}});
+
+// Galería ampliable
+var shots=[].slice.call(document.querySelectorAll(".shot")), lb=document.getElementById("lb"), lbImg=document.getElementById("lb-img"), lbCap=document.getElementById("lb-cap"), cur=0, lastFocus=null;
+function show(i){cur=(i+shots.length)%shots.length;var im=shots[cur].querySelector("img");lbImg.src=im.src;lbImg.alt=im.alt;lbCap.textContent=(cur+1)+" / "+shots.length+" · "+shots[cur].querySelector(".cap").textContent;}
+function openLb(i){lastFocus=document.activeElement;show(i);lb.hidden=false;document.body.style.overflow="hidden";document.getElementById("lb-x").focus();}
+function closeLb(){lb.hidden=true;document.body.style.overflow="";if(lastFocus)lastFocus.focus();}
+shots.forEach(function(s,i){s.addEventListener("click",function(){openLb(i);});});
+document.getElementById("lb-prev").addEventListener("click",function(){show(cur-1);});
+document.getElementById("lb-next").addEventListener("click",function(){show(cur+1);});
+document.getElementById("lb-x").addEventListener("click",closeLb);
+lb.addEventListener("click",function(e){if(e.target===lb)closeLb();});
+document.addEventListener("keydown",function(e){if(lb.hidden)return;if(e.key==="Escape")closeLb();if(e.key==="ArrowLeft")show(cur-1);if(e.key==="ArrowRight")show(cur+1);});
+var tx=null;lb.addEventListener("touchstart",function(e){tx=e.touches[0].clientX;},{passive:true});
+lb.addEventListener("touchend",function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1));tx=null;});
+
+// Reproductores: se cargan al pulsar (la web va más rápida y no mete cookies hasta entonces).
+// Solo se incrustan en la web definitiva (dominios de abajo). En cualquier otro sitio,
+// como la vista previa del artifact, la portada se queda y al pulsar se abre YouTube/SoundCloud.
+// Si se compra dominio propio, añadirlo a esta lista.
+var EMBED_HOSTS=["sergiodobladogarcia-creator.github.io","localhost","127.0.0.1"];
+var EMBED_OK=EMBED_HOSTS.indexOf(location.hostname)!==-1;
+document.querySelectorAll(".poster-btn").forEach(function(b){
+  b.addEventListener("click",function(e){
+    if(!EMBED_OK) return;          // deja que el enlace abra el vídeo en una pestaña nueva
+    e.preventDefault();
+    var f=document.createElement("iframe");f.src=b.dataset.src;f.title=b.dataset.title;
+    f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.setAttribute("allowfullscreen","");
+    // YouTube exige saber desde qué web se reproduce; sin esto sale el "error 153" de configuración
+    f.referrerPolicy="strict-origin-when-cross-origin";
+    b.parentNode.replaceChild(f,b);
+  });
+});
+
+// Copiar teléfono, email y bio
+function copyText(btn,val,target){
+  var orig=btn.innerHTML;
+  function done(){btn.textContent=LANG==="en"?"Copied":"Copiado";setTimeout(function(){btn.innerHTML=orig;},1600);}
+  function fallback(){if(!target)return;var r=document.createRange();r.selectNodeContents(target);var s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent=LANG==="en"?"Selected":"Seleccionado";setTimeout(function(){btn.innerHTML=orig;},1600);}
+  try{navigator.clipboard.writeText(val).then(done,fallback);}catch(e){fallback();}
+}
+document.querySelectorAll(".copy").forEach(function(b){b.addEventListener("click",function(){copyText(b,b.dataset.copy,b.parentNode.querySelector(".num,.mail"));});});
+document.getElementById("copy-bio").addEventListener("click",function(){var p=document.getElementById("bio-short");copyText(this,p.textContent,p);});
+
+// Formulario de booking -> correo con la propuesta escrita
+var MAIL="socrambookings@gmail.com";
+var form=document.getElementById("form"), send=document.getElementById("send"), msg=document.getElementById("form-msg"), PROPUESTA="";
+function val(id){return document.getElementById(id).value.trim();}
+function buildMail(){
+  var fecha=val("f-date"), asunto, txt;
+  if(fecha){var d=parse(fecha);fecha=d.getDate()+" "+MESES_L[LANG][d.getMonth()].toLowerCase()+" "+d.getFullYear();}
+  var tipo=document.getElementById("f-type"); tipo=tipo.options[tipo.selectedIndex].text;
+  if(LANG==="en"){
+    asunto="Booking proposal · "+(fecha||"date TBC")+(val("f-place")?" · "+val("f-place"):"");
+    txt="Hi SØCRAM,\n\nI'm "+(val("f-name")||"…")+" and I'd like to book you.\n\n• Date: "+(fecha||"…")+"\n• Club / city: "+(val("f-place")||"-")+"\n• Event: "+tipo+(val("f-msg")?"\n• Details: "+val("f-msg"):"")+"\n\nThanks!";
+  } else {
+    asunto="Propuesta de booking · "+(fecha||"fecha por concretar")+(val("f-place")?" · "+val("f-place"):"");
+    txt="Hola SØCRAM,\n\nSoy "+(val("f-name")||"…")+" y quiero contratarte.\n\n• Fecha: "+(fecha||"…")+"\n• Sala / ciudad: "+(val("f-place")||"-")+"\n• Evento: "+tipo+(val("f-msg")?"\n• Detalles: "+val("f-msg"):"")+"\n\n¡Gracias!";
+  }
+  PROPUESTA=asunto+"\n\n"+txt;
+  send.href="mailto:"+MAIL+"?subject="+encodeURIComponent(asunto)+"&body="+encodeURIComponent(txt);
+}
+var buildWa=buildMail;
+document.getElementById("copy-proposal").addEventListener("click",function(){copyText(this,"Para: "+MAIL+"\nAsunto: "+PROPUESTA);});
+form.addEventListener("input",function(e){buildWa();var f=e.target.closest(".field");if(f)f.classList.remove("err");msg.textContent="";});
+form.addEventListener("change",buildWa);
+form.addEventListener("submit",function(e){e.preventDefault();});
+send.addEventListener("click",function(e){
+  var bad=["f-name","f-date"].filter(function(id){return !val(id);});
+  if(bad.length){
+    e.preventDefault();
+    bad.forEach(function(id){document.getElementById(id).closest(".field").classList.add("err");});
+    msg.textContent=LANG==="en"?"Add your name and the event date so he can check availability.":"Pon tu nombre y la fecha del evento para que pueda mirar disponibilidad.";
+    document.getElementById(bad[0]).focus();
+  }
+});
+
+// Arranque
+var saved="es"; try{saved=localStorage.getItem("socram-lang")||"es";}catch(e){}
+if(saved==="en"){setLang("en");} else {renderDates();buildWa();}
+</script>
+</body>
+</html>
