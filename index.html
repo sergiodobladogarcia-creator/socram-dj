@@ -699,7 +699,7 @@ lb.addEventListener("touchend",function(e){if(tx===null)return;var dx=e.changedT
 // Solo se incrustan en la web definitiva (dominios de abajo). En cualquier otro sitio,
 // como la vista previa del artifact, la portada se queda y al pulsar se abre YouTube/SoundCloud.
 // Si se compra dominio propio, añadirlo a esta lista.
-var EMBED_HOSTS=["socram-dj.pages.dev","sergiodobladogarcia-creator.github.io","localhost","127.0.0.1"];
+var EMBED_HOSTS=["socram-dj.sergiodobladogarcia.workers.dev","sergiodobladogarcia-creator.github.io","localhost","127.0.0.1"];
 var EMBED_OK=EMBED_HOSTS.indexOf(location.hostname)!==-1;
 document.querySelectorAll(".poster-btn").forEach(function(b){
   b.addEventListener("click",function(e){
